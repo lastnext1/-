@@ -1,0 +1,36 @@
+**********************************************************************
+PROJECT NAME: D:\project\????\sysc\wincproj\wincc\wincc.mcp
+
+MIGRATION OBJECTS: 
+CS Database
+RT Database
+pictures and libraries
+reports
+scripts
+local graphics library
+Basis Process Control
+
+START TIME:    2017-10-25 09:49:19
+
+CS Database Migration - CCMigration_620_700 succeeded. 
+CS Database Migration - CCMigration_700_703 succeeded. 
+CS Database Migration - CCMigration_703_720 succeeded. 
+CS Database Migration - CCUnicodeMigrate succeeded. 
+CS Database Migration - CCMigration_720_Update succeeded. 
+CS Database Migration - CCMigration_720_730 succeeded. 
+CS Database Migration - CCMigration_730_731 succeeded. 
+CS Database Migration - DbInit-Script succeeded. 
+CS Database Migration - CCUnicodeMigrate succeeded. 
+Configuration Database Migration succeeded. 
+Configuration Database Migration succeeded. 
+Runtime Database Migration - CCUnicodeMigrate succeeded. 
+Runtime Database Migration - DbInit-Script succeeded. 
+Runtime Database Migration succeeded. 
+Script Migration - VB scripts succeeded. 
+Report Migration - line layouts succeeded. 
+Report Migration - page layouts succeeded. 
+Script Migration - C scripts succeeded. 
+Picture Migration succeeded. 
+FINISH TIME:   2017-10-25 09:50:43
+
+**********************************************************************

@@ -1,0 +1,7 @@
+[Properties]
+ProjectType=2
+[SymbolicName]
+SymbolicName=sysc_dysc_hmi
+Permanent=TRUE
+[Download]
+Mode=0

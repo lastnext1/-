@@ -1,0 +1,246 @@
+--------------------------OK------------------------------
+
+All Template simbols found
+
+--------------------------OK------------------------------
+
+DCF template Data 0 [First-Level-Provider]
+DCF template Data 1 INS=
+DCF template Data 2 INSINFO=
+DCF template Data 3 INSINFO2=
+DCF template Data 4 IVAR2=
+DCF template Data 5 IRTO=
+DCF template Data 6 IASO=
+DCF template Data 7 IArchive=
+DCF template Data 8 IText=
+DCF template Data 9 IAlarmData=
+DCF template Data 10 ICCDMRT=
+DCF template Data 11 IHIERARCHY=
+DCF template Data 12 IOPTIONS=
+DCF template Data 13 ICSIG=
+DCF template Data 14 IArchiveControl=
+DCF template Data 15 IUABasic=
+DCF template Data 16 ITagTable=
+DCF template Data 17 INSINFO2ALG=
+DCF template Data 18 INSINFO2TLG=
+DCF template Data 19 IEVENT=
+DCF template Data 20 ICCProfileStorage=
+DCF template Data 21 IFileService=
+DCF template Data 22 ;******************************************************************
+DCF template Data 23 ; INS provider
+DCF template Data 24 ;******************************************************************
+DCF template Data 25 [INS-First]
+DCF template Data 26 IID={47838AA5-41EA-11D0-B59B-0020AFBE27D7}
+DCF template Data 27 Server = @RTONS
+DCF template Data 28 Default=
+DCF template Data 29 [INS-Second]
+DCF template Data 30 ;******************************************************************
+DCF template Data 31 ; INSInfo provider
+DCF template Data 32 ;******************************************************************
+DCF template Data 33 [INSINFO-First]
+DCF template Data 34 IID={47838AA5-41EA-11D0-B59B-0020AFBE27D8}
+DCF template Data 35 Server = @RTONS
+DCF template Data 36 Default=
+DCF template Data 37 [INSINFO-Second]
+DCF template Data 38 ;******************************************************************
+DCF template Data 39 ; INSInfo2 provider
+DCF template Data 40 ;******************************************************************
+DCF template Data 41 [INSINFO2-First]
+DCF template Data 42 Server= @Siemens.INSInf2Mx
+DCF template Data 43 IID = {47838A74-41EA-11D0-B59B-0020AFBE27D7}
+DCF template Data 44 Default =
+DCF template Data 45 [INSINFO2-Second]
+DCF template Data 46 ;******************************************************************
+DCF template Data 47 ; INSINFO2ALG provider
+DCF template Data 48 ;******************************************************************
+DCF template Data 49 [INSINFO2ALG-First]
+DCF template Data 50 Server= @Siemens.INSInf2Mx
+DCF template Data 51 IID = {47838A74-41EA-11D0-B59B-0020AFBE27D7}
+DCF template Data 52 Default =
+DCF template Data 53 [INSINFO2ALG-Second]
+DCF template Data 54 ;******************************************************************
+DCF template Data 55 ; INSINFO2TLG provider
+DCF template Data 56 ;******************************************************************
+DCF template Data 57 [INSINFO2TLG-First]
+DCF template Data 58 Server= @Siemens.INSInf2Mx
+DCF template Data 59 IID = {47838A74-41EA-11D0-B59B-0020AFBE27D7}
+DCF template Data 60 Default =
+DCF template Data 61 [INSINFO2TLG-Second]
+DCF template Data 62 ;******************************************************************
+DCF template Data 63 ; IVar provider
+DCF template Data 64 ;******************************************************************
+DCF template Data 65 [IVAR2-First]
+DCF template Data 66 IID={23EBEDE0-BD9B-11D1-BD5A-0080C7F7898A}
+DCF template Data 67 Server = @Simatic.IVarMx.1
+DCF template Data 68 [IVAR2-Second]
+DCF template Data 69 ;******************************************************************
+DCF template Data 70 ; IRTO provider
+DCF template Data 71 ;******************************************************************
+DCF template Data 72 [IRTO-First]
+DCF template Data 73 IID={47838A50-41EA-11D0-B59B-0020AFBE27D0}
+DCF template Data 74 Server = @RTONS
+DCF template Data 75 [IRTO-Second]
+DCF template Data 76 ;******************************************************************
+DCF template Data 77 ; IASO provider
+DCF template Data 78 ; This are only dummy values
+DCF template Data 79 ;******************************************************************
+DCF template Data 80 [IASO-First]
+DCF template Data 81 IID={63A87800-23D9-11d3-9026-0080C70ACEA7}
+DCF template Data 82 Server = @WinCC.Not.Used.1
+DCF template Data 83 [IASO-Second]
+DCF template Data 84 ;******************************************************************
+DCF template Data 85 ; IArchive provider
+DCF template Data 86 ;******************************************************************
+DCF template Data 87 [IArchive-First]
+DCF template Data 88 IID={2179ABD3-9621-11D1-B57D-00A0241CD963}
+DCF template Data 89 Server = @ScIArchiveMx.ScIArchiveMx.1
+DCF template Data 90 [IArchive-Second]
+DCF template Data 91 ;******************************************************************
+DCF template Data 92 ; IText
+DCF template Data 93 ;******************************************************************
+DCF template Data 94 [IText-First]
+DCF template Data 95 IID={713E052E-9D3A-11D1-924A-0020AFCB5B70}
+DCF template Data 96 Server = @Simatic.ITextMx.1
+DCF template Data 97 [IText-Second]
+DCF template Data 98 ;******************************************************************
+DCF template Data 99 ; IAlarmData
+DCF template Data 100 ;******************************************************************
+DCF template Data 101 [IAlarmData-First]
+DCF template Data 102 IID={E2B3D910-A6A4-11D1-829A-00A0C9109A01}
+DCF template Data 103 Server = @Simatic.IAlarmDataMx.1
+DCF template Data 104 [IAlarmData-Second]
+DCF template Data 105 ;******************************************************************
+DCF template Data 106 ; ICCDmRt provider
+DCF template Data 107 ;******************************************************************
+DCF template Data 108 [ICCDMRT-First]
+DCF template Data 109 IID={F0928140-4603-11D1-AE59-006097662572}
+DCF template Data 110 Server = @WinCC.CCDmRtMx.1
+DCF template Data 111 [ICCDMRT-Second]
+DCF template Data 112 ;******************************************************************
+DCF template Data 113 ; IHierarchy provider
+DCF template Data 114 ;******************************************************************
+DCF template Data 115 [IHIERARCHY-First]
+DCF template Data 116 IID={823576D7-FC6E-11d1-996A-0060085D39EC}
+DCF template Data 117 Server = @WinCC.CCHierarchySrv.1
+DCF template Data 118 [IHIERARCHY-Second]
+DCF template Data 119 ;******************************************************************
+DCF template Data 120 ; IOptions provider
+DCF template Data 121 ;******************************************************************
+DCF template Data 122 [IOPTIONS-First]
+DCF template Data 123 IID={F0084793-BE5F-11D1-BDD4-0060085D395F}
+DCF template Data 124 Server = @WinCC.CCCfgAsoRw.1
+DCF template Data 125 [IOPTIONS-Second]
+DCF template Data 126 ;******************************************************************
+DCF template Data 127 ; ICSig provider
+DCF template Data 128 ;******************************************************************
+DCF template Data 129 [ICSIG-First]
+DCF template Data 130 IID={77C294A1-1FD5-11d2-983F-0060085D48B9}
+DCF template Data 131 Server = @WinCC.CCCSigMx.1
+DCF template Data 132 [ICSIG-Second]
+DCF template Data 133 ;******************************************************************
+DCF template Data 134 ; IArchiveControl provider
+DCF template Data 135 ;******************************************************************
+DCF template Data 136 [IARCHIVECONTROL-First]
+DCF template Data 137 IID={E055C7F3-D55B-11D2-94ED-00105AB05613}
+DCF template Data 138 Server = @WinCC.CArchiveControl.1
+DCF template Data 139 [IARCHIVECONTROL-Second]
+DCF template Data 140 ;******************************************************************
+DCF template Data 141 ; IUABasic provider
+DCF template Data 142 ;******************************************************************
+DCF template Data 143 [IUABasic-First]
+DCF template Data 144 IID={0F6EAA35-F312-11D2-8717-0060087315EF}
+DCF template Data 145 Server = @ScIUaBasicMx.ScIUaBasicMx.1
+DCF template Data 146 ;******************************************************************
+DCF template Data 147 ; ITagTable provider
+DCF template Data 148 ;******************************************************************
+DCF template Data 149 [ITagTable-First]
+DCF template Data 150 IID={A7C6FA21-9333-11D2-B5E7-00A02450CEB6}
+DCF template Data 151 Server = @WinCC.CCTTMx.1
+DCF template Data 152 [ITagTable-Second]
+DCF template Data 153 ;******************************************************************
+DCF template Data 154 ; IEVENT provider
+DCF template Data 155 ;******************************************************************
+DCF template Data 156 [IEVENT-First]
+DCF template Data 157 IID={DFD46CF1-D79B-11d2-A48D-00609709E40B}
+DCF template Data 158 Server = @SCSIEventDHX.IEventDH.1
+DCF template Data 159 [IEVENT-Second]
+DCF template Data 160 ;******************************************************************
+DCF template Data 161 ; ICCProfileStorage provider
+DCF template Data 162 ;******************************************************************
+DCF template Data 163 [ICCProfileStorage-First]
+DCF template Data 164 IID={4765BB58-868D-49AD-B21C-405E3B52F5F1}
+DCF template Data 165 Server = @SCSICCProfileStorageMuxX.CICCProfileStorageMux.1
+DCF template Data 166 Default=
+DCF template Data 167 [ICCProfileStorage-Second]
+DCF template Data 168 ;******************************************************************
+DCF template Data 169 ; IFileService provider
+DCF template Data 170 ;******************************************************************
+DCF template Data 171 [IFileService-First]
+DCF template Data 172 IID={EF76B519-E80C-41B4-8E84-70B4FC83E0E8}
+DCF template Data 173 Server = @SCSIFileServiceMuxX.FileServiceMux.1
+DCF template Data 174 Default=
+DCF template Data 175 [IFileService-Second]
+DCF template Data 176 ;******************************************************************
+DCF template Data 177 ; Distribution of the servers to their host
+DCF template Data 178 ;******************************************************************
+DCF template Data 179 [ServerHosts]
+DCF template Data 180 Server1=@RTONS					localhost
+DCF template Data 181 Server2=@Simatic.IVarMx.1				localhost
+DCF template Data 182 Server3=@ScIArchiveMx.ScIArchiveMx.1	localhost
+DCF template Data 183 Server4=@Simatic.ITextMx.1				localhost
+DCF template Data 184 Server5=@Simatic.IAlarmDataMx.1			localhost
+DCF template Data 185 Server6=@WinCC.CCDmRtMx.1				localhost
+DCF template Data 186 Server7=@WinCC.Not.Used.1				localhost
+DCF template Data 187 Server8=@WinCC.CCHierarchySrv.1			localhost
+DCF template Data 188 Server9=@WinCC.CCCfgAsoRw.1				localhost
+DCF template Data 189 Server10=@WinCC.CCCSigMx.1				localhost
+DCF template Data 190 Server11=@WinCC.CArchiveControl.1		localhost
+DCF template Data 191 Server12=@ScIUaBasicMx.ScIUaBasicMx.1	localhost
+DCF template Data 192 Server13=@Siemens.INSInf2Mx				localhost
+DCF template Data 193 Server14=@WinCC.CCTTMx.1				localhost
+DCF template Data 194 Server15=<?XML><Cfg><ProgId>WinCC.DmNSInfo.1</ProgId><Prj></Prj><Srv>WITHPACKAGES</Srv><Red>!WinCC!</Red></Cfg> localhost
+DCF template Data 195 Server16=<?XML><Cfg><ProgId>WinCC.AlgNSInfo2.1</ProgId><Prj></Prj><Red>!WinCC!</Red></Cfg> localhost
+DCF template Data 196 Server17=<?XML><Cfg><ProgId>WinCC.TlgNSInfo2.1</ProgId><Prj></Prj><Red>!WinCC!</Red></Cfg> localhost
+DCF template Data 197 Server18=@SCSIEventDHX.IEventDH.1			localhost
+DCF template Data 198 Server19=<?XML><Cfg><ProgId>WinCC.EventServer.1</ProgId><Prj></Prj></Cfg> localhost
+DCF template Data 199 Server20=@SCSICCProfileStorageMuxX.CICCProfileStorageMux.1	localhost
+DCF template Data 200 Server21=@SCSIFileServiceMuxX.FileServiceMux.1	localhost
+DCF template Data 201 ;******************************************************************
+DCF template Data 202 ; Redundancy of hosts
+DCF template Data 203 ;******************************************************************
+DCF template Data 204 [RedundantHosts]
+DCF template Data 205 ;******************************************************************
+DCF template Data 206 ; Distribution of hosts
+DCF template Data 207 ;******************************************************************
+DCF template Data 208 [DistributionHosts]
+DCF template Data 209 ;******************************************************************
+DCF template Data 210 ; server prefixes
+DCF template Data 211 ;******************************************************************
+DCF template Data 212 [INS-Prefix]
+DCF template Data 213 [INSINFO-Prefix]
+DCF template Data 214 [INSINFO2-Prefix]
+DCF template Data 215 Prefix1=@LocalMachine:: <?XML><Cfg><ProgId>WinCC.DmNSInfo.1</ProgId><Prj></Prj><Srv>WITHPACKAGES</Srv><Red>!WinCC!</Red></Cfg>
+DCF template Data 216 [INSINFO2ALG-Prefix]
+DCF template Data 217 Prefix1=@LocalMachine:: <?XML><Cfg><ProgId>WinCC.AlgNSInfo2.1</ProgId><Prj></Prj><Red>!WinCC!</Red></Cfg>
+DCF template Data 218 [INSINFO2TLG-Prefix]
+DCF template Data 219 Prefix1=@LocalMachine:: <?XML><Cfg><ProgId>WinCC.TlgNSInfo2.1</ProgId><Prj></Prj><Red>!WinCC!</Red></Cfg>
+DCF template Data 220 [IVAR2-Prefix]
+DCF template Data 221 [IRTO-Prefix]
+DCF template Data 222 [IASO-Prefix]
+DCF template Data 223 [IArchive-Prefix]
+DCF template Data 224 [IText-Prefix]
+DCF template Data 225 [IAlarmData-Prefix]
+DCF template Data 226 [ICCDmRt-Prefix]
+DCF template Data 227 [IHIERARCHY-Prefix]
+DCF template Data 228 [IOptions-Prefix]
+DCF template Data 229 [ICSIG-Prefix]
+DCF template Data 230 [IArchiveControl-Prefix]
+DCF template Data 231 [IUABasic-Prefix]
+DCF template Data 232 [ITagTable-Prefix]
+DCF template Data 233 [IEVENT-Prefix]
+DCF template Data 234 Prefix1=@LocalMachine:: <?XML><Cfg><ProgId>WinCC.EventServer.1</ProgId><Prj></Prj></Cfg>
+DCF template Data 235 [ICCProfileStorage-Prefix]
+DCF template Data 236 [IFileService-Prefix]
+DCF template Data 237 [Digest-Section]
+DCF template Data 238 Signature =	
+DCF template Data 239 PublicKey = 06020000002400005253413100020000010001005354A2F4049861F9C3DB65779B54020815D8892F035271490443AF4CEE0FCB422C6531DD6588FACCCD47EAB525F4EBE60152FD0EEE28ACD159929A6CB1F93AAE
